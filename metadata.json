@@ -1,0 +1,6 @@
+{
+  "name": "논어 명구 한문 학습",
+  "description": "태블릿 화면에 맞춘 한문 논어 명구 단원 차시별 학습 앱 (개념 설명, 시뮬레이션, 확인 퀴즈 5문항, 정리)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
